@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore the top 10 electronic gadgets in 2026, their descriptions, uses, and key features.">
+<title>Top 10 Electronic Gadgets in 2026</title>
+<style>
+:root{--navy:#071426;--navy2:#0d2038;--cyan:#36d5ed;--ink:#152238;--muted:#6e7d91;--paper:#f3f7fb;--line:#e3eaf2}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+a{color:inherit}
+.hero{min-height:390px;padding:76px 7vw 70px;background:radial-gradient(circle at 80% 20%,#16486a 0,transparent 34%),linear-gradient(125deg,#071426,#102d4a);color:#fff;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff20;border-radius:50%;right:8%;top:25px;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff05}
+.hero-content{max-width:780px;position:relative;z-index:1}
+.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:4px;text-transform:uppercase;margin-bottom:15px}
+.hero h1{font-size:clamp(35px,6vw,64px);line-height:1.05;letter-spacing:-2px;margin-bottom:18px}
+.hero p{font-size:17px;color:#c2d0df;max-width:620px;margin-bottom:28px}
+.hero-btn{display:inline-block;background:var(--cyan);color:#052034;text-decoration:none;font-weight:800;padding:13px 24px;border-radius:8px;transition:.2s}
+.hero-btn:hover{transform:translateY(-3px);background:#7ceafa}
+.page-wrap{max-width:1440px;margin:0 auto;padding:34px 24px 70px;display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;align-items:start}
+.sidebar{background:var(--navy);color:#fff;border-radius:16px;padding:27px 20px;position:sticky;top:22px;box-shadow:0 14px 35px #0b1c3020}
+.side-kicker{color:var(--cyan);font-size:10px;font-weight:800;letter-spacing:3px;margin-bottom:8px}
+.sidebar h2{font-size:23px;line-height:1.2;margin-bottom:7px}
+.side-note{font-size:13px;color:#9eafc3;margin-bottom:22px}
+.nav-list{display:grid;gap:5px}
+.nav-link{display:grid;grid-template-columns:30px 1fr 14px;align-items:center;gap:9px;padding:11px 9px;border-radius:8px;text-decoration:none;color:#d5dfeb;font-size:13px;font-weight:700;line-height:1.25;transition:.2s}
+.nav-link:hover,.nav-link:focus{background:#142b46;color:#fff;outline:none}
+.nav-number{color:var(--cyan);font-size:13px;font-weight:900}
+.nav-arrow{color:#8293a8;font-size:15px}
+.main-content{min-width:0}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:4px 2px 20px}
+.section-heading .eyebrow{margin-bottom:5px}
+.section-heading h2{font-size:29px;line-height:1.15}
+.section-heading p{color:var(--muted);font-size:13px}
+.gadget-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px;margin-bottom:22px;box-shadow:0 8px 24px #18324b08;scroll-margin-top:22px}
+.card-topline{display:flex;justify-content:space-between;align-items:center;color:#159bb5;font-size:11px;font-weight:900;letter-spacing:2px}
+.tag{background:#e9faff;color:#148da5;padding:5px 9px;border-radius:30px;font-size:9px;letter-spacing:1px}
+.gadget-card h2{font-size:27px;line-height:1.2;margin:9px 0 20px;color:#10233c}
+.gadget-layout{display:grid;grid-template-columns:minmax(220px,34%) 1fr;gap:25px;align-items:start}
+.image-wrap{background:linear-gradient(145deg,#edf4f9,#f8fbfd);border-radius:12px;min-height:250px;display:flex;align-items:center;justify-content:center;padding:15px;overflow:hidden}
+.image-wrap img{width:100%;height:250px;object-fit:contain;display:block}
+.gadget-info h3{font-size:14px;color:#122d49;margin:0 0 7px}
+.gadget-info p{font-size:14px;color:#58677b;line-height:1.8;margin-bottom:17px}
+.features-title{margin-top:10px!important}
+.features{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}
+.features li{position:relative;padding:8px 10px 8px 25px;background:#f4f8fb;border-radius:7px;font-size:12px;color:#40536a}
+.features li:before{content:"✓";position:absolute;left:10px;color:#0ca9c1;font-weight:900}
+.back-link{display:inline-block;margin-top:19px;color:#148da5;text-decoration:none;font-size:12px;font-weight:800}
+.back-link:hover{text-decoration:underline}
+footer{background:var(--navy);color:#aebdce;text-align:center;padding:28px 20px;font-size:12px}
+footer strong{color:#fff}
+@media(max-width:850px){.page-wrap{grid-template-columns:1fr;padding:20px 14px 50px}.sidebar{position:relative;top:0}.nav-list{grid-template-columns:repeat(2,minmax(0,1fr))}.gadget-layout{grid-template-columns:1fr 1.2fr}}
+@media(max-width:600px){.hero{min-height:340px;padding:60px 24px}.hero h1{letter-spacing:-1px}.page-wrap{padding:15px 9px 35px;gap:17px}.sidebar{padding:23px 16px}.nav-list{grid-template-columns:1fr 1fr}.nav-link{font-size:12px;padding:10px 6px;grid-template-columns:25px 1fr 10px}.gadget-card{padding:18px 15px}.gadget-layout{grid-template-columns:1fr}.image-wrap{min-height:220px}.image-wrap img{height:220px}.features{grid-template-columns:1fr}.section-heading{display:block}.section-heading p{margin-top:6px}}
+</style>
+</head>
+<body id="top">
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Technology • Innovation • Everyday Life</div>
+    <h1>TOP 10 ELECTRONIC GADGETS</h1>
+    <p>Let's discover together the new and most useful gadgets in our everyday life in 2026. Explore each gadget, learn what it does, and check out its key features.</p>
+    <a class="hero-btn" href="#gadgets">EXPLORE THE GADGETS&nbsp; ↓</a>
+  </div>
+</header>
+<div class="page-wrap" id="gadgets">
+  <aside class="sidebar">
+    <div class="side-kicker">QUICK NAVIGATION</div>
+    <h2>GADGET LIST</h2>
+    <p class="side-note">Choose a gadget to explore</p>
+    <nav class="nav-list" aria-label="Gadget navigation">
+      <a class="nav-link" href="#gadget-1"><span class="nav-number">01</span><span>Smartphone</span><span class="nav-arrow">↗</span></a>
+<a class="nav-link" href="#gadget-2"><span class="nav-number">02</span><span>Laptop</span><span class="nav-arrow">↗</span></a>
+<a class="nav-link" href="#gadget-3"><span class="nav-number">03</span><span>Smartwatch</span><span class="nav-arrow">↗</span></a>
+<a class="nav-link" href="#gadget-4"><span class="nav-number">04</span><span>Wireless Earbuds</span><span class="nav-arrow">↗</span></a>
+<a class="nav-link" href="#gadget-5"><span class="nav-number">05</span><span>Tablet</span><span class="nav-arrow">↗</span></a>
+<a class="nav-link" href="#gadget-6"><span class="nav-number">06</span><span>Digital Camera</span><span class="nav-arrow">↗</span></a>
+<a class="nav-link" href="#gadget-7"><span class="nav-number">07</span><span>Gaming Console</span><span class="nav-arrow">↗</span></a>
+<a class="nav-link" href="#gadget-8"><span class="nav-number">08</span><span>Smart TV</span><span class="nav-arrow">↗</span></a>
+<a class="nav-link" href="#gadget-9"><span class="nav-number">09</span><span>Drone</span><span class="nav-arrow">↗</span></a>
+<a class="nav-link" href="#gadget-10"><span class="nav-number">10</span><span>Smart Speaker</span><span class="nav-arrow">↗</span></a>
+    </nav>
+  </aside>
+  <main class="main-content">
+    <div class="section-heading">
+      <div><div class="eyebrow">Explore the collection</div><h2>Top 10 Gadgets in 2026</h2></div>
+      <p>10 devices • descriptions • key features</p>
+    </div>
+    
+      <article class="gadget-card" id="gadget-1">
+        <div class="card-topline"><span>GADGET 01</span><span class="tag">TOP 10 • 2026</span></div>
+        <h2>Smartphone</h2>
+        <div class="gadget-layout">
+          <div class="image-wrap"><img src="images/gadget-1.webp" alt="Smartphone"></div>
+          <div class="gadget-info">
+            <h3>About this gadget</h3>
+            <p>A smartphone is an advanced mobile device that allows people to communicate and perform different digital activities. It combines the functions of a traditional cellphone and a computer in one portable device. Smartphones have a touchscreen, camera, internet connection, and operating system that allow users to access various applications.
+It can be used for making calls, sending text messages, browsing websites, taking photos and videos, watching movies, playing games, attending online classes, and using social media. Some smartphones also have advanced features such as fingerprint scanners, facial recognition, GPS navigation, and artificial intelligence.
+Smartphones make everyday tasks easier and faster because users can access information, communicate with others, and manage their daily activities anytime and anywhere. They are now an important part of modern life, especially in education, business, entertainment, and communication.</p>
+            <h3 class="features-title">Key features</h3>
+            <ul class="features"><li>Touchscreen display</li>
+<li>High-quality camera</li>
+<li>Internet and Wi-Fi connection</li>
+<li>Bluetooth connectivity</li>
+<li>GPS navigation</li></ul>
+          </div>
+        </div>
+        <a class="back-link" href="#gadgets">↑ Back to gadget list</a>
+      </article>
+
+      <article class="gadget-card" id="gadget-2">
+        <div class="card-topline"><span>GADGET 02</span><span class="tag">TOP 10 • 2026</span></div>
+        <h2>Laptop</h2>
+        <div class="gadget-layout">
+          <div class="image-wrap"><img src="images/gadget-2.webp" alt="Laptop"></div>
+          <div class="gadget-info">
+            <h3>About this gadget</h3>
+            <p>A laptop is a portable electronic device designed to perform different tasks such as studying, working, browsing the internet, creating documents, watching videos, and playing games. It has a built-in screen, keyboard, touchpad, speakers, battery, and other important components that allow users to use it without connecting many external devices. Unlike desktop computers, laptops are lightweight and easy to carry, making them useful for students, employees, business owners, and professionals. 
+Laptops can run different applications and software for programming, graphic design, video editing, online meetings, and other activities. They can also connect to the internet through Wi-Fi or an Ethernet cable, allowing users to communicate, search for information, download files, and access online services. Most modern laptops have fast processors, enough storage, high-quality displays, and rechargeable batteries that support everyday tasks.
+Overall, a laptop is an important gadget in modern life because it makes studying, working, communicating, and entertainment more convenient. It helps people complete their tasks efficiently whether they are at home, in school, in the office, or traveling.</p>
+            <h3 class="features-title">Key features</h3>
+            <ul class="features"><li>Portable and easy to carry</li>
+<li>Fast proccesing performance</li>
+<li>Large storage caapacity</li>
+<li>WIFI and  bluetooth connectivity</li>
+<li>Supports multitasking</li></ul>
+          </div>
+        </div>
+        <a class="back-link" href="#gadgets">↑ Back to gadget list</a>
+      </article>
+
+      <article class="gadget-card" id="gadget-3">
+        <div class="card-topline"><span>GADGET 03</span><span class="tag">TOP 10 • 2026</span></div>
+        <h2>Smartwatch</h2>
+        <div class="gadget-layout">
+          <div class="image-wrap"><img src="images/gadget-3.jpg" alt="Smartwatch"></div>
+          <div class="gadget-info">
+            <h3>About this gadget</h3>
+            <p>A smartwatch is a wearable electronic device that looks like a regular wristwatch but has advanced features and technology. It is designed to help users manage their daily activities, monitor their health, receive notifications, and stay connected without always using their smartphones. Most smartwatches have a touchscreen display, rechargeable battery, sensors, and wireless connectivity such as Bluetooth and Wi-Fi.
+Smartwatches can track different physical activities, including walking, running, cycling, and exercising. They can also monitor health information such as heart rate, sleep patterns, blood oxygen levels, and daily steps, depending on the model. Users can receive calls, read text messages, check notifications, set alarms, use timers, and control music directly from their wrists.
+Some modern smartwatches also have GPS, fitness tracking, voice assistants, and water resistance, making them useful for everyday activities and outdoor adventures. They are especially helpful for people who want to monitor their fitness goals, organize their schedules, and access important information quickly.</p>
+            <h3 class="features-title">Key features</h3>
+            <ul class="features"><li>Tracks heart rate and daily activities</li>
+<li>Counts step and calories</li>
+<li>Display calls and notifications</li>
+<li>Monitor sleep</li>
+<li>Connects to smartphones</li></ul>
+          </div>
+        </div>
+        <a class="back-link" href="#gadgets">↑ Back to gadget list</a>
+      </article>
+
+      <article class="gadget-card" id="gadget-4">
+        <div class="card-topline"><span>GADGET 04</span><span class="tag">TOP 10 • 2026</span></div>
+        <h2>Wireless Earbuds</h2>
+        <div class="gadget-layout">
+          <div class="image-wrap"><img src="images/gadget-4.webp" alt="Wireless Earbuds"></div>
+          <div class="gadget-info">
+            <h3>About this gadget</h3>
+            <p>Wireless earbuds are small, portable audio devices designed to let users listen to music, watch videos, make phone calls, and enjoy other audio without using wired connections. Unlike traditional earphones, wireless earbuds connect to smartphones, tablets, laptops, and other compatible devices through Bluetooth technology. They usually come with a charging case that protects the earbuds and provides extra battery power when they are not in use.
+Most wireless earbuds have built-in microphones, touch controls, rechargeable batteries, and different sound settings. Some advanced models also offer noise cancellation, which helps reduce background sounds, and transparency mode, which allows users to hear their surroundings while listening. They are designed to be lightweight and comfortable, making them easy to carry and use during daily activities.
+Wireless earbuds are useful for students, workers, travelers, and people who enjoy listening to music or watching videos. They can also be used for online classes, virtual meetings, phone calls, and entertainment. Since they have no wires, users can move freely without worrying about tangled cables.</p>
+            <h3 class="features-title">Key features</h3>
+            <ul class="features"><li>Wireless bluetooth connection</li>
+<li>Portable and lightweight</li>
+<li>Built-in microphone</li>
+<li>Noise cancelation</li>
+<li>Rechargeable battery</li></ul>
+          </div>
+        </div>
+        <a class="back-link" href="#gadgets">↑ Back to gadget list</a>
+      </article>
+
+      <article class="gadget-card" id="gadget-5">
+        <div class="card-topline"><span>GADGET 05</span><span class="tag">TOP 10 • 2026</span></div>
+        <h2>Tablet</h2>
+        <div class="gadget-layout">
+          <div class="image-wrap"><img src="images/gadget-5.webp" alt="Tablet"></div>
+          <div class="gadget-info">
+            <h3>About this gadget</h3>
+            <p>A tablet is a portable electronic device that is larger than a smartphone but usually smaller than a laptop. It has a touchscreen display that allows users to interact with applications, browse the internet, watch videos, play games, read digital books, and perform different tasks using their fingers or a stylus pen. Most tablets have a rechargeable battery, built-in cameras, speakers, microphones, and wireless connectivity such as Wi-Fi and Bluetooth.
+Tablets are designed to provide a convenient way of accessing digital information and entertainment. They can be used for online classes, taking notes, creating presentations, drawing, editing photos, watching movies, and communicating with other people. Some models support detachable keyboards, allowing users to type documents and complete school or office work more easily.
+Modern tablets have improved processors, high-quality screens, larger storage capacities, and long-lasting batteries. They are also compatible with different applications for education, business, creativity, and entertainment. Because of their lightweight design, tablets are easy to carry and use at home, school, work, or while traveling.</p>
+            <h3 class="features-title">Key features</h3>
+            <ul class="features"><li>Touch screen display</li>
+<li>Portable and lightweight</li>
+<li>Supports drawing and note taking</li>
+<li>Internet connectivity</li>
+<li>Can run different applications</li></ul>
+          </div>
+        </div>
+        <a class="back-link" href="#gadgets">↑ Back to gadget list</a>
+      </article>
+
+      <article class="gadget-card" id="gadget-6">
+        <div class="card-topline"><span>GADGET 06</span><span class="tag">TOP 10 • 2026</span></div>
+        <h2>Digital Camera</h2>
+        <div class="gadget-layout">
+          <div class="image-wrap"><img src="images/gadget-6.webp" alt="Digital Camera"></div>
+          <div class="gadget-info">
+            <h3>About this gadget</h3>
+            <p>A digital camera is an electronic device used to capture photographs and record videos using digital technology. Unlike traditional film cameras, digital cameras store pictures and videos in a memory card or internal storage, allowing users to view, edit, delete, and transfer their files easily. They are designed to capture important moments, beautiful scenery, special events, and everyday activities with clear and detailed images.
+Most digital cameras have a lens, image sensor, LCD screen, flash, zoom controls, and different shooting modes. Some advanced models also include autofocus, image stabilization, high-resolution sensors, and wireless connectivity. These features help users take better pictures even in different lighting conditions and environments.
+Digital cameras are commonly used by photographers, travelers, students, content creators, and professionals. They are useful for photography, filmmaking, vlogging, product photography, and documenting special occasions such as birthdays, weddings, and school events. Some cameras also allow users to adjust settings such as brightness, focus, shutter speed, and ISO to achieve their preferred photo quality.</p>
+            <h3 class="features-title">Key features</h3>
+            <ul class="features"><li>Capture high quality photos</li>
+<li>Record videos</li>
+<li>Optical zoom feature</li>
+<li>Adjustable camera settings</li>
+<li>Stores photos using a memory card</li></ul>
+          </div>
+        </div>
+        <a class="back-link" href="#gadgets">↑ Back to gadget list</a>
+      </article>
+
+      <article class="gadget-card" id="gadget-7">
+        <div class="card-topline"><span>GADGET 07</span><span class="tag">TOP 10 • 2026</span></div>
+        <h2>Gaming Console</h2>
+        <div class="gadget-layout">
+          <div class="image-wrap"><img src="images/gadget-7.webp" alt="Gaming Console"></div>
+          <div class="gadget-info">
+            <h3>About this gadget</h3>
+            <p>A gaming console is an electronic device specially designed for playing video games and providing entertainment. It allows users to enjoy different types of games on a television, monitor, or built-in screen, depending on the console model. Gaming consoles usually come with controllers that allow players to move characters, perform actions, and interact with the game. They also have processors, graphics systems, storage, and internet connectivity to support different gaming experiences.
+Modern gaming consoles offer various features such as high-quality graphics, fast loading times, online multiplayer games, digital game downloads, and streaming services. Some consoles also support virtual reality, allowing players to experience games in a more realistic and interactive way. Users can connect with friends online, compete with other players, save their game progress, and access entertainment applications.
+Gaming consoles are popular among children, teenagers, and adults because they provide an enjoyable way to relax and spend free time. They can also help develop problem-solving skills, creativity, teamwork, and quick decision-making through different types of games</p>
+            <h3 class="features-title">Key features</h3>
+            <ul class="features"><li>Plays video games</li>
+<li>Supports multiplayer gaming</li>
+<li>High-quality graphics</li>
+<li>Connects to tv or monitor</li>
+<li>SDupports online gaming</li></ul>
+          </div>
+        </div>
+        <a class="back-link" href="#gadgets">↑ Back to gadget list</a>
+      </article>
+
+      <article class="gadget-card" id="gadget-8">
+        <div class="card-topline"><span>GADGET 08</span><span class="tag">TOP 10 • 2026</span></div>
+        <h2>Smart TV</h2>
+        <div class="gadget-layout">
+          <div class="image-wrap"><img src="images/gadget-8.jpg" alt="Smart TV"></div>
+          <div class="gadget-info">
+            <h3>About this gadget</h3>
+            <p>A Smart TV is an advanced television that connects to the internet and allows users to access different online applications and digital entertainment services. Unlike traditional televisions, a Smart TV can stream movies, television shows, music, and videos through platforms such as YouTube, Netflix, and other streaming applications. It combines the functions of a regular television with some features of a computer and smartphone.
+Most Smart TVs have built-in Wi-Fi, Bluetooth, high-resolution displays, speakers, and an operating system that allows users to download and use applications. Some models also support voice commands, screen mirroring, gaming, and smart home connections. These features make it easier for users to control their television, connect other devices, and enjoy different types of entertainment.
+Smart TVs are commonly used at home for watching movies, following news programs, playing games, listening to music, and browsing online content. They provide convenient access to entertainment without requiring many additional devices. Some modern models also offer 4K or 8K resolution, providing clearer and more detailed images.</p>
+            <h3 class="features-title">Key features</h3>
+            <ul class="features"><li>Connects to the internet</li>
+<li>Supports streaming application</li>
+<li>High-definition display</li>
+<li>Voice control</li>
+<li>Connects to other smart devices</li></ul>
+          </div>
+        </div>
+        <a class="back-link" href="#gadgets">↑ Back to gadget list</a>
+      </article>
+
+      <article class="gadget-card" id="gadget-9">
+        <div class="card-topline"><span>GADGET 09</span><span class="tag">TOP 10 • 2026</span></div>
+        <h2>Drone</h2>
+        <div class="gadget-layout">
+          <div class="image-wrap"><img src="images/gadget-9.jpg" alt="Drone"></div>
+          <div class="gadget-info">
+            <h3>About this gadget</h3>
+            <p>A drone is an electronic flying device that can be controlled remotely or programmed to fly automatically. It is commonly equipped with multiple propellers, motors, sensors, and a rechargeable battery that allow it to fly in different directions and maintain its balance while in the air. Many modern drones also have built-in cameras that can capture high-quality photos and videos from different angles and heights.
+Drones are widely used for photography, videography, mapping, surveying, agriculture, and other professional activities. They allow users to capture aerial views of landscapes, buildings, beaches, and special events that are difficult to photograph from the ground. Some advanced drones include GPS, obstacle detection, automatic flight modes, and intelligent tracking features that make flying easier and safer.
+Drones are also useful in different industries, such as construction, farming, filmmaking, and disaster response. They can help monitor large areas, inspect buildings, deliver certain supplies, and collect important information without requiring people to reach dangerous or difficult locations.</p>
+            <h3 class="features-title">Key features</h3>
+            <ul class="features"><li>Remote-Controlled flying device</li>
+<li>Captures aerial photos and videos</li>
+<li>GPS navigation</li>
+<li>Automatic flight modes</li>
+<li>Obstacle detection (based on model)</li></ul>
+          </div>
+        </div>
+        <a class="back-link" href="#gadgets">↑ Back to gadget list</a>
+      </article>
+
+      <article class="gadget-card" id="gadget-10">
+        <div class="card-topline"><span>GADGET 10</span><span class="tag">TOP 10 • 2026</span></div>
+        <h2>Smart Speaker</h2>
+        <div class="gadget-layout">
+          <div class="image-wrap"><img src="images/gadget-10.webp" alt="Smart Speaker"></div>
+          <div class="gadget-info">
+            <h3>About this gadget</h3>
+            <p>A smart speaker is an electronic device designed to play music, answer questions, provide information, and perform different tasks using voice commands. Unlike ordinary speakers, smart speakers have built-in voice assistants that allow users to control the device by simply speaking. They usually connect to the internet through Wi-Fi and can also connect to smartphones and other compatible devices using Bluetooth.
+Most smart speakers have built-in microphones, high-quality speakers, wireless connectivity, and voice recognition technology. They can play music, set alarms, give weather updates, answer questions, create reminders, and control compatible smart home devices such as lights, televisions, and air conditioners. Some models also allow users to make calls and manage their daily schedules through voice commands.
+Smart speakers are commonly used in homes, offices, and other places where people want convenient access to information and entertainment. They help users perform simple tasks without needing to touch their phones or computers. Popular smart speakers include devices with voice assistants such as Amazon Alexa, Google Assistant, and Apple Siri.</p>
+            <h3 class="features-title">Key features</h3>
+            <ul class="features"><li>Voice-Controlled assistant</li>
+<li>Plays music and audio</li>
+<li>Answers questions</li>
+<li>Controls compatible smart home devices</li>
+<li>Connects through wifi or bluetooth</li></ul>
+          </div>
+        </div>
+        <a class="back-link" href="#gadgets">↑ Back to gadget list</a>
+      </article>
+  </main>
+</div>
+<footer><strong>TOP 10 ELECTRONIC GADGETS IN 2026</strong><br>Designed for learning and exploring modern technology. <a href="#top" style="color:#36d5ed;text-decoration:none">Back to top ↑</a></footer>
+</body>
+</html>
